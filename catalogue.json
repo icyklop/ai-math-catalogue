@@ -15,7 +15,7 @@
    "status": "pending",
    "lean": "yes",
    "confidence": "medium",
-   "primary_source": "https://x.com/__alpoge__/status/2130080183470411888",
+   "primary_source": "https://arxiv.org/abs/0902.3961",
    "postcutoff": "https://postcutoff.com/e/2026-12-07-alpoge-claude-abc-vojta-effective-mordell-claim/",
    "id": "2026-12-07-alpoge-claude-abc-vojta-effective-mordell-claim"
   },
@@ -225,7 +225,7 @@
    "status": "pending",
    "lean": "yes",
    "confidence": "medium",
-   "primary_source": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+   "primary_source": "https://arxiv.org/abs/2612.05491",
    "postcutoff": "https://postcutoff.com/e/2026-12-02-anthropic-claude-invariant-subspace-problem-hilbert-space-counterexample/",
    "id": "2026-12-02-anthropic-claude-invariant-subspace-problem-hilbert-space-counterexample"
   },
