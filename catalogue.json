@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "source": "https://postcutoff.com",
  "license": "CC-BY-4.0",
- "count": 400,
+ "count": 405,
  "results": [
   {
    "date": "2026-12-10",
@@ -51,6 +51,21 @@
   },
   {
    "date": "2026-12-10",
+   "problem": "Is Connes–Størmer entropy a complete conjugacy invariant for the Bernoulli shifts of the hyperfinite II₁ factor? (Connes–Størmer 1975; Popa, W*-News Q7.1, 2025)",
+   "result": "Claimed yes: θ_p and θ_q are conjugate iff H(p) = H(q), with a conjugacy that also carries one canonical Cartan subalgebra onto the other",
+   "open_since": "1975",
+   "ai_system": "ChatGPT",
+   "human_role": "Two senior authors; key reduction and later theorems proved with ChatGPT's assistance, final sections finished in dialogue with ChatGPT",
+   "verification": "Unrefereed arXiv preprint; no formalization",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.17299",
+   "postcutoff": "https://postcutoff.com/e/2026-12-10-connes-stormer-bernoulli-shifts-entropy-classification-nicoara-popa-chatgpt/",
+   "id": "2026-12-10-connes-stormer-bernoulli-shifts-entropy-classification-nicoara-popa-chatgpt"
+  },
+  {
+   "date": "2026-12-10",
    "problem": "Existence of energy-admissible weak solutions of incompressible Euler for every L² initial datum",
    "result": "Global admissible weak solutions on T^d (d > 1) and R^d for every divergence-free L² datum, by convex integration",
    "open_since": "",
@@ -96,6 +111,36 @@
   },
   {
    "date": "2026-12-10",
+   "problem": "Does every periodic compact Hausdorff (equivalently, profinite) group have finite exponent? (Kaplansky 1949; Iltis 1968; Hewitt–Ross (28.23)(b); Ribes–Zalesskii 4.8.5b; Kourovka Notebook 20.116)",
+   "result": "Claimed positive answer: every periodic profinite group has finite exponent; a profinite group has an element of infinite order iff its finite quotients have unbounded element orders",
+   "open_since": "1949",
+   "ai_system": "ChatGPT",
+   "human_role": "Two-author paper; ChatGPT 'used extensively in developing mathematical arguments, checking proof steps and references, carrying out finite computations' and writing the English text",
+   "verification": "Unrefereed arXiv preprint; no formalization; no expert check reported",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.17142",
+   "postcutoff": "https://postcutoff.com/e/2026-12-10-periodic-profinite-groups-finite-exponent-kaplansky-peng-yang-chatgpt/",
+   "id": "2026-12-10-periodic-profinite-groups-finite-exponent-kaplansky-peng-yang-chatgpt"
+  },
+  {
+   "date": "2026-12-10",
+   "problem": "Pathwise uniqueness for nonnegative solutions of the density SPDE of one-dimensional super-Brownian motion, ∂ₜu = ½∂ₓₓu + √u Ẇ",
+   "result": "Claimed negative answer: for a tent-shaped initial condition there are two nonnegative solutions with the same white noise that are not indistinguishable",
+   "open_since": "",
+   "ai_system": "GPT-6.2 Sol; GPT-6.2 Astra",
+   "human_role": "Two authors; GPT models used for exploration, derivations and to generate the Lean formalization; authors checked and revised the arguments",
+   "verification": "Lean 4 formalization of the main theorem (public repository; README reports only standard axioms; not independently rebuilt by us); paper unrefereed",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.17220",
+   "postcutoff": "https://postcutoff.com/e/2026-12-10-super-brownian-motion-spde-pathwise-nonuniqueness-li-sun-gpt-lean/",
+   "id": "2026-12-10-super-brownian-motion-spde-pathwise-nonuniqueness-li-sun-gpt-lean"
+  },
+  {
+   "date": "2026-12-10",
    "problem": "Wegner's conjecture (1977) on the chromatic number of squares of planar graphs",
    "result": "χ(G²) ≤ ⌊3Δ/2⌋ + 1 for planar G with sufficiently large maximum degree Δ",
    "open_since": "1977",
@@ -126,6 +171,21 @@
   },
   {
    "date": "2026-12-09",
+   "problem": "Inhomogeneous Littlewood conjecture (Bugeaud's question; Chow–Jones Conjecture 1.3): lim inf |q|·‖α₁q − η₁‖·‖α₂q − η₂‖ = 0 for all shifts whenever 1, α₁, α₂ are ℚ-linearly independent",
+   "result": "Claimed disproof by explicit lacunary α₁, α₂ and shifts η_i = (1 + α_i)/2; extended (with ChatGPT 6 Pro) to all dimensions, algebraically independent numbers and full-dimensional sets of shifts",
+   "open_since": "",
+   "ai_system": "Claude Fable 5.2; ChatGPT 6 Pro",
+   "human_role": "Single-author paper written 'in the process of conversation with' Claude Fable 5.2; the follow-up's generalizations came from questions put to ChatGPT 6 Pro by Moshchevitin and Shulga, with some parts checked",
+   "verification": "Unrefereed arXiv preprint and Hexagon deposit; short explicit construction; no formalization",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.15829",
+   "postcutoff": "https://postcutoff.com/e/2026-12-09-inhomogeneous-littlewood-conjecture-disproved-moshchevitin-claude-fable/",
+   "id": "2026-12-09-inhomogeneous-littlewood-conjecture-disproved-moshchevitin-claude-fable"
+  },
+  {
+   "date": "2026-12-09",
    "problem": "Integral Hodge conjecture for one-cycles on rationally connected varieties (questions of Soulé–Voisin and Kollár)",
    "result": "Claimed surjectivity of the integral cycle class map for one-cycles, including torsion classes, on all smooth projective rationally connected complex varieties",
    "open_since": "",
@@ -153,6 +213,21 @@
    "primary_source": "https://arxiv.org/abs/2612.13488",
    "postcutoff": "https://postcutoff.com/e/2026-12-09-kobayashi-hyperbolicity-almost-every-hypersurface-guo-hou-xie-chatgpt/",
    "id": "2026-12-09-kobayashi-hyperbolicity-almost-every-hypersurface-guo-hou-xie-chatgpt"
+  },
+  {
+   "date": "2026-12-09",
+   "problem": "Bijective proof of the q,t-symmetry H̃_μ(x;q,t) = H̃_μ′(x;t,q) from Haglund's combinatorial formula (open since the 2004–2005 formula)",
+   "result": "Two claimed fully bijective proofs (Loehr; Hawkes); Loehr's corrects and completes an OpenAI model's qtBench preprint that relied on an algebraic identity at a key step",
+   "open_since": "2004",
+   "ai_system": "OpenAI frontier model (qtBench; unnamed); Claude; Codex",
+   "human_role": "Loehr reviewed the AI preprint, rejected one step as cheating and wrote a new proof, keeping two AI-suggested ingredients; Claude found two formulas from data. Hawkes used Codex for finite checks and exploration",
+   "verification": "Unrefereed arXiv preprints; the AI's original preprint is not public; expert review of the AI proof by Loehr",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.15693",
+   "postcutoff": "https://postcutoff.com/e/2026-12-09-macdonald-qt-symmetry-bijective-proof-loehr-openai-qtbench-cheating/",
+   "id": "2026-12-09-macdonald-qt-symmetry-bijective-proof-loehr-openai-qtbench-cheating"
   },
   {
    "date": "2026-12-08",
