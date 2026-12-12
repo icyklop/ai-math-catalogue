@@ -1,9 +1,54 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "source": "https://postcutoff.com",
  "license": "CC-BY-4.0",
- "count": 408,
+ "count": 413,
  "results": [
+  {
+   "date": "2026-12-12",
+   "problem": "Inverse theorem for directional Gowers norms with arbitrary fixed lattice directions (Milićević's conjectured structure; related to Austin's General Structural Conjecture)",
+   "result": "Qualitative inverse theorem on F_p^d and [N]^d: large directional norm implies correlation with products of coset-wise nilsequences of the expected degrees",
+   "open_since": "",
+   "ai_system": "Codex",
+   "human_role": "Leng chose the problem, attached an unpublished manuscript and steered Codex through special cases; he labels the work primarily AI-generated and not yet checked by a human",
+   "verification": "Unrefereed Hexagon preprint; no formal proof; no human check claimed",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.01372",
+   "postcutoff": "https://postcutoff.com/e/2026-12-12-directional-gowers-norm-inverse-theorem-leng-codex/",
+   "id": "2026-12-12-directional-gowers-norm-inverse-theorem-leng-codex"
+  },
+  {
+   "date": "2026-12-11",
+   "problem": "Integrality of rigid local systems (part of Simpson's conjecture that rigid local systems are of geometric origin)",
+   "result": "Every semisimple complex local system on a compact Kähler manifold that is an isolated point of the character variety with determinant of finite order is defined over the ring of integers of a number field; every irreducible component of the character variety has an integral point",
+   "open_since": "1992",
+   "ai_system": "GPT-6; GPT-6.2; Codex",
+   "human_role": "Litt chose the question, steered about three months of conversations (733 prompts) and wrote up the result; he attributes all proofs, and is willing to attribute all ideas, to the models; he understands the main proofs but not the whole theory",
+   "verification": "Unrefereed preprint on Hexagon; full conversation archive public; no formal proof",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.01289",
+   "postcutoff": "https://postcutoff.com/e/2026-12-11-integrality-rigid-local-systems-litt-gpt-6-2/",
+   "id": "2026-12-11-integrality-rigid-local-systems-litt-gpt-6-2"
+  },
+  {
+   "date": "2026-12-11",
+   "problem": "Gyárfás–Lehel question (1985): is the piercing number of axis-parallel rectangles bounded by a constant times the matching number? Also: constant-factor approximation for weighted maximum independent set of rectangles",
+   "result": "τ(F) ≤ 1.6·10¹¹ ν(F) for all finite families of axis-parallel rectangles; deterministic (2+ε)-approximation for weighted MWISR",
+   "open_since": "1985",
+   "ai_system": "ChatGPT",
+   "human_role": "Zerbib posted the work as primarily AI-generated and partly checked by her; Gajjala, Raman and Ray's paper is mixed authorship, partly checked; both say ChatGPT developed the proofs and drafted the manuscripts",
+   "verification": "Unrefereed preprints on Hexagon; no formal proof",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.01301",
+   "postcutoff": "https://postcutoff.com/e/2026-12-11-gyarfas-lehel-rectangle-piercing-linear-bound-zerbib-chatgpt/",
+   "id": "2026-12-11-gyarfas-lehel-rectangle-piercing-linear-bound-zerbib-chatgpt"
+  },
   {
    "date": "2026-12-11",
    "problem": "No loop conjecture (1985) and strong no loop conjecture (Zacharia; named 1993) for Artin algebras",
@@ -18,6 +63,21 @@
    "primary_source": "https://hexagonmath.org/abs/2612.01270",
    "postcutoff": "https://postcutoff.com/e/2026-12-11-no-loop-conjecture-counterexample-qiyue-tang-gpt-6-2-astra/",
    "id": "2026-12-11-no-loop-conjecture-counterexample-qiyue-tang-gpt-6-2-astra"
+  },
+  {
+   "date": "2026-12-11",
+   "problem": "Scott's problem (Dana Scott, 1962): is every Scott set the standard system of a nonstandard model of Peano arithmetic?",
+   "result": "Two forcing constructions of non-realizable Scott sets of size ℵ₂ (with continuum ℵ₂); with Knight–Nadel's theorem for size ≤ ℵ₁ under CH, the statement is independent of ZFC",
+   "open_since": "1962",
+   "ai_system": "GPT-6.3 Astra",
+   "human_role": "Glazer brought his earlier ZF approach and strategy; the Cohen and tournament arguments were developed in collaboration with Astra, which wrote the manuscript; Glazer reviewed it under his Protocol A",
+   "verification": "Author verification only (Protocol A); no peer review, no formal proof; an independent random-forcing derivation by another researcher",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://github.com/elliotglazer/astra-6-3-math",
+   "postcutoff": "https://postcutoff.com/e/2026-12-11-scotts-problem-independent-of-zfc-glazer-gpt-6-3-astra/",
+   "id": "2026-12-11-scotts-problem-independent-of-zfc-glazer-gpt-6-3-astra"
   },
   {
    "date": "2026-12-11",
@@ -5553,6 +5613,21 @@
    "primary_source": "https://arxiv.org/abs/2610.12853",
    "postcutoff": "https://postcutoff.com/e/2026-08-10-claude-riemann-zeta-zeros-two-thirds/",
    "id": "2026-08-10-claude-riemann-zeta-zeros-two-thirds"
+  },
+  {
+   "date": "2026-08-09",
+   "problem": "Realize the Mathieu group M23, the last sporadic simple group, as a Galois group over Q",
+   "result": "Explicit regular M23-extension of Q(t) and an explicit degree-23 polynomial over Q with Galois group M23 (plus a new M22 realization)",
+   "open_since": "1989",
+   "ai_system": "Claude Fable 5; Claude Fable 5.1; Claude Opus 4.8; ChatGPT 5.6 Sol",
+   "human_role": "Human-led: strategy and conceptual analysis by the six authors; AI used for literature search, code generation, checking and proofreading; final verification in Magma and PARI/GP without AI",
+   "verification": "Computer-certified (Magma GaloisProof); preprint, not yet refereed; accepted by Epoch AI's verifier as a solution",
+   "status": "confirmed",
+   "lean": "no",
+   "confidence": "high",
+   "primary_source": "https://arxiv.org/abs/2608.08538",
+   "postcutoff": "https://postcutoff.com/e/2026-08-09-mathieu-m23-galois-group-over-q-poonen-pries-claude/",
+   "id": "2026-08-09-mathieu-m23-galois-group-over-q-poonen-pries-claude"
   },
   {
    "date": "2026-08-05",
