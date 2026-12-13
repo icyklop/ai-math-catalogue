@@ -1,9 +1,69 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "source": "https://postcutoff.com",
  "license": "CC-BY-4.0",
- "count": 413,
+ "count": 417,
  "results": [
+  {
+   "date": "2026-12-13",
+   "problem": "Bang's affine plank conjecture (1951): planks covering a convex body have relative widths summing to at least 1",
+   "result": "Proof for every compact convex body in every dimension, by an integration argument with log-concave densities over 3^n sign words",
+   "open_since": "1951",
+   "ai_system": "GPT-6.3 Astra; Claude Fable 5.2",
+   "human_role": "Krachun and Balitskiy posed the problem to the model and checked the proof; they state GPT-6.3 Astra found it, Claude Fable 5.2 wrote the exposition, and they claim no credit",
+   "verification": "Unrefereed preprint; the two contributors say they have read and understood the proof; no formal proof",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.01526",
+   "postcutoff": "https://postcutoff.com/e/2026-12-13-bang-plank-conjecture-proof-krachun-balitskiy-gpt-6-3-astra/",
+   "id": "2026-12-13-bang-plank-conjecture-proof-krachun-balitskiy-gpt-6-3-astra"
+  },
+  {
+   "date": "2026-12-13",
+   "problem": "Gorenstein symmetry conjecture for Artin algebras (Auslander–Reiten 1991; Conjecture (13) in Auslander–Reiten–Smalø 1995)",
+   "result": "Counterexample over every field: a finite-dimensional algebra with finite left and infinite right self-injective dimension (and one-sided infinite little finitistic dimension)",
+   "open_since": "1991",
+   "ai_system": "GPT-6.3 Astra; Gemini 4 Neon; Codex",
+   "human_role": "Enomoto chose the problem and kept the models going over five months; GPT-6.3 Astra found the counterexample and proof; Gemini 4 Neon wrote the paper; the author states he has not checked the proof",
+   "verification": "Unrefereed preprint; model-checked only; Lean formalization in progress; independent simplification attempt by Qiyue Tang",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.01488",
+   "postcutoff": "https://postcutoff.com/e/2026-12-13-gorenstein-symmetry-conjecture-counterexample-enomoto-gpt-6-3-astra/",
+   "id": "2026-12-13-gorenstein-symmetry-conjecture-counterexample-enomoto-gpt-6-3-astra"
+  },
+  {
+   "date": "2026-12-12",
+   "problem": "Schanuel's conjecture (1960s); extended Riemann hypothesis for Dedekind zeta functions (and the Riemann hypothesis, 1859); abc conjecture (1985) with explicit constants; Vojta; Zilber–Pink; Leopoldt (1962)",
+   "result": "Claimed proofs in 12 AI-written manuscripts; Lean proofs of the formal statements of ERH/RH/GRH, classical and effective abc, and complex and p-adic Schanuel pass an independent MIT re-check; the papers themselves are unreviewed",
+   "open_since": "1859",
+   "ai_system": "unnamed internal OpenAI model",
+   "human_role": "OpenAI says an unnamed internal model produced the manuscripts and Lean proofs during evaluations on open problems; human roles in selection, checking and writing are not described",
+   "verification": "Lean-verified formal statements (independent sandboxed rebuild and kernel replays by Andrew Sutherland, MIT, 12 Dec); match between formal statements and the papers' claims not yet confirmed; no peer review",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+   "postcutoff": "https://postcutoff.com/e/2026-12-12-openai-twelve-manuscripts-schanuel-erh-abc/",
+   "id": "2026-12-12-openai-twelve-manuscripts-schanuel-erh-abc"
+  },
+  {
+   "date": "2026-12-12",
+   "problem": "Three-dimensional Blaschke–Lebesgue problem: least volume among bodies of constant width (Bonnesen–Fenchel conjecture, 1934)",
+   "result": "The two Meissner tetrahedra are, up to congruence, the only minimizers",
+   "open_since": "1934",
+   "ai_system": "GPT-6.2 Astra; Gemini 4 Carbon; Claude Fable 5.2",
+   "human_role": "Human-led with AI tools throughout (developing and reviewing proofs, calculations, exposition); the author says he checked the proofs independently",
+   "verification": "Unrefereed preprint; author-checked; no formal proof",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.01390",
+   "postcutoff": "https://postcutoff.com/e/2026-12-12-blaschke-lebesgue-3d-meissner-tetrahedra-liu-ai-assisted/",
+   "id": "2026-12-12-blaschke-lebesgue-3d-meissner-tetrahedra-liu-ai-assisted"
+  },
   {
    "date": "2026-12-12",
    "problem": "Inverse theorem for directional Gowers norms with arbitrary fixed lattice directions (Milićević's conjectured structure; related to Austin's General Structural Conjecture)",
@@ -6201,6 +6261,11 @@
   }
  ],
  "roundups": [
+  {
+   "date": "2026-12-13",
+   "title": "Hexagon and arXiv, 13 Dec: GPT-6.3 Astra's first weekend (Grünbaum–Nash-Williams, Big Line or Big Clique, Motzkin–Schmidt, Rado boundedness, Br = Br′, better-than-2 weighted 2-ECSS), bounded gaps ≤ 168, the MLSI conjecture, Kronheimer's canonical class, and three Epoch FrontierMath open problems",
+   "postcutoff": "https://postcutoff.com/e/2026-12-13-hexagon-results-december-13-listing/"
+  },
   {
    "date": "2026-11-15",
    "title": "AI-assisted results in the 15 Nov sweep: Dvir's AI-found real LCCs, untwisted groupoid models for classifiable C*-algebras, a GFF limit for 3D Ising interfaces, Rayleigh's plate conjecture in d = 4, 5, the lemniscate conjecture, TEQ is PSPACE-complete, longest unbordered factors in linear time, Borsuk b(4) ≤ 6, AxiomProver's matroid for stack-sorting, plus 26 Hexagon backlog lines",
