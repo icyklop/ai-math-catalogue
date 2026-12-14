@@ -1,9 +1,24 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "source": "https://postcutoff.com",
  "license": "CC-BY-4.0",
- "count": 417,
+ "count": 420,
  "results": [
+  {
+   "date": "2026-12-14",
+   "problem": "Vaught's conjecture (1961): a complete first-order theory in a countable language has either countably many or perfectly many (2^ℵ0) countable models up to isomorphism",
+   "result": "Disproved (claimed): a complete first-order theory in a countable language with exactly ℵ1 countable models and no perfect set of pairwise non-isomorphic countable models, obtained by transferring the Ackerman–Freer–Knight L_ω1,ω counterexample",
+   "open_since": "1961",
+   "ai_system": "GPT-6.3 Astra; ChatGPT",
+   "human_role": "AI-led with expert direction: four model theorists posed the problem, suggested the link to Martin's conjecture and the Morleyized normal form; ChatGPT generated the transfer argument, the write-up and the Lean formalization",
+   "verification": "Lean formalization on GitHub (builds on the Comparator-checked AFK formalization); unrefereed Hexagon preprint, partly checked by humans",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.01919",
+   "postcutoff": "https://postcutoff.com/e/2026-12-14-vaught-conjecture-false-first-order-conant-freitag-harrison-trainor-terry-chatgpt/",
+   "id": "2026-12-14-vaught-conjecture-false-first-order-conant-freitag-harrison-trainor-terry-chatgpt"
+  },
   {
    "date": "2026-12-13",
    "problem": "Bang's affine plank conjecture (1951): planks covering a convex body have relative widths summing to at least 1",
@@ -33,6 +48,21 @@
    "primary_source": "https://hexagonmath.org/abs/2612.01488",
    "postcutoff": "https://postcutoff.com/e/2026-12-13-gorenstein-symmetry-conjecture-counterexample-enomoto-gpt-6-3-astra/",
    "id": "2026-12-13-gorenstein-symmetry-conjecture-counterexample-enomoto-gpt-6-3-astra"
+  },
+  {
+   "date": "2026-12-13",
+   "problem": "Lieb's permanental dominance conjecture (1966) for ordinary immanants: Imm_λ(A) ≤ χ^λ(1) per(A) for positive semidefinite Hermitian A",
+   "result": "Proof claimed for all n and all partitions λ: exact certificates through order 13,456 plus an analytic argument for n ≥ 13,457",
+   "open_since": "1966",
+   "ai_system": "GPT-5.6; GPT-6; GPT-6.2; GPT-6.3 Astra-Pro; Codex; Gemini 4 Neon",
+   "human_role": "AI-assisted, human-directed: Sra chose approaches and key reorganisations; the models developed substantial parts of the proof, the certificate search and much of the text",
+   "verification": "Unrefereed Hexagon preprint; replayable exact-arithmetic certificates; analytic part checked by AI, human verification pending",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.01823",
+   "postcutoff": "https://postcutoff.com/e/2026-12-13-lieb-permanental-dominance-conjecture-immanants-sra-gpt-6-3-astra/",
+   "id": "2026-12-13-lieb-permanental-dominance-conjecture-immanants-sra-gpt-6-3-astra"
   },
   {
    "date": "2026-12-12",
@@ -93,6 +123,21 @@
    "primary_source": "https://hexagonmath.org/abs/2612.01289",
    "postcutoff": "https://postcutoff.com/e/2026-12-11-integrality-rigid-local-systems-litt-gpt-6-2/",
    "id": "2026-12-11-integrality-rigid-local-systems-litt-gpt-6-2"
+  },
+  {
+   "date": "2026-12-11",
+   "problem": "Jacobson's conjecture (Jacobson 1956; two-sided form after Herstein 1965): in a left and right noetherian ring the intersection of the powers of the Jacobson radical is zero",
+   "result": "Disproved (claimed): an explicit left and right noetherian complex algebra with ∩ J(R)ⁿ ≠ 0",
+   "open_since": "1956",
+   "ai_system": "Claude Fable 5.2; ChatGPT-6 Astra",
+   "human_role": "AI-led discovery: Fang ran a months-long AI-assisted investigation (ChatGPT notes, then about ten days with Claude); Claude found the construction and proof; Bell wrote exposition and literature context",
+   "verification": "Unrefereed arXiv preprint; human-checked exposition; no formal proof",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.17947",
+   "postcutoff": "https://postcutoff.com/e/2026-12-11-jacobson-conjecture-noetherian-rings-counterexample-fang-bell-claude-fable/",
+   "id": "2026-12-11-jacobson-conjecture-noetherian-rings-counterexample-fang-bell-claude-fable"
   },
   {
    "date": "2026-12-11",
@@ -6261,6 +6306,11 @@
   }
  ],
  "roundups": [
+  {
+   "date": "2026-12-14",
+   "title": "Hexagon and arXiv, 14 Dec: a nonnegative formula for Schubert structure constants, the Formanek–Zelmanov–Lubotzky conjecture, the Brown–Douglas–Fillmore question on the Calkin algebra, Chen–Lih–Wu and Meyer's equitable colouring conjectures, every convex ternary sextic is SOS, the C^{p'}-conjecture and the Krzyż conjecture, among 264 Hexagon works and 188 arXiv papers with AI disclosures",
+   "postcutoff": "https://postcutoff.com/e/2026-12-14-hexagon-arxiv-results-december-14-listing/"
+  },
   {
    "date": "2026-12-13",
    "title": "Hexagon and arXiv, 13 Dec: GPT-6.3 Astra's first weekend (Grünbaum–Nash-Williams, Big Line or Big Clique, Motzkin–Schmidt, Rado boundedness, Br = Br′, better-than-2 weighted 2-ECSS), bounded gaps ≤ 168, the MLSI conjecture, Kronheimer's canonical class, and three Epoch FrontierMath open problems",
