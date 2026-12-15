@@ -1,9 +1,99 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "source": "https://postcutoff.com",
  "license": "CC-BY-4.0",
- "count": 420,
+ "count": 430,
  "results": [
+  {
+   "date": "2026-12-15",
+   "problem": "Beal's conjecture (1993, $1M AMS-held prize); Erdős–Mollin–Walsh conjecture on consecutive powerful numbers; Nagell–Ljunggren and signed Catalan equations",
+   "result": "Claimed proofs in four AI-written manuscripts; Lean formalization claims Beal's conjecture and Fermat's Last Theorem by a route different from the paper; the other results are not formalized",
+   "open_since": "1993",
+   "ai_system": "unnamed internal OpenAI model",
+   "human_role": "OpenAI says an unnamed internal model produced the manuscripts and Lean proofs; human roles in selection and checking are not described",
+   "verification": "Lean proof published with Comparator targets, no independent rebuild yet (15 Dec); no peer review",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db",
+   "postcutoff": "https://postcutoff.com/e/2026-12-15-openai-beal-conjecture-fermat-erdos-mollin-walsh-claim/",
+   "id": "2026-12-15-openai-beal-conjecture-fermat-erdos-mollin-walsh-claim"
+  },
+  {
+   "date": "2026-12-15",
+   "problem": "Graham's pebbling conjecture (1989); Scholz conjecture on addition chains (1937); Grünbaum–Nash-Williams conjecture; Toffoli–Margolus conjecture; and six further named problems",
+   "result": "Claimed counterexamples to Graham's pebbling, Scholz, Toffoli–Margolus, octal-game periodicity and Lander's conjectures; claimed proof of Grünbaum–Nash-Williams; improved Černý and lattice packing bounds",
+   "open_since": "1937",
+   "ai_system": "GPT-6.3 Astra; Claude Opus 5.5; Claude Fable 5.2",
+   "human_role": "Gu chose the problems from Wikipedia's lists and directed GPT-6.3 Astra; the model found constructions and proofs; Claude Opus 5.5 wrote the papers and Lean code",
+   "verification": "Lean 4 formalizations reported sorry-free for nine of ten results (standard axioms only); papers unrefereed",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment",
+   "postcutoff": "https://postcutoff.com/e/2026-12-15-qiyuan-gu-wikipedia-open-problems-gpt-6-3-astra-graham-pebbling-scholz/",
+   "id": "2026-12-15-qiyuan-gu-wikipedia-open-problems-gpt-6-3-astra-graham-pebbling-scholz"
+  },
+  {
+   "date": "2026-12-14",
+   "problem": "Second part of Hilbert's 16th problem for quadratic vector fields: H(2) = 4",
+   "result": "Claimed: at most three limit cycles around one equilibrium, at most four in total, only in configuration (3,1); H(2) = 4",
+   "open_since": "1900",
+   "ai_system": "Codex; Gemini Neon",
+   "human_role": "Gerko submitted the work; labels say primarily AI-generated and not checked or understood by any human",
+   "verification": "Lean 4: three Mathlib-only statements verified by the Palomar registry at commit 01071278; manuscript unrefereed",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "low",
+   "primary_source": "https://hexagonmath.org/abs/2612.01431",
+   "postcutoff": "https://postcutoff.com/e/2026-12-14-hilbert-sixteenth-quadratic-h2-equals-4-gerko-codex-lean/",
+   "id": "2026-12-14-hilbert-sixteenth-quadratic-h2-equals-4-gerko-codex-lean"
+  },
+  {
+   "date": "2026-12-14",
+   "problem": "KPZ fluctuation exponents (variance n^{2/3}) and curvature of the limit shape for lattice first-passage percolation",
+   "result": "Claimed: Var T(0,z) ≍ |z|^{2/3} in every direction with stretched-exponential tails on scale |z|^{1/3}; limit shape uniformly convex with C^{2,γ} boundary; separately, convergence to the directed landscape (Lean in progress)",
+   "open_since": "",
+   "ai_system": "GPT-6.3 Astra",
+   "human_role": "Scott Armstrong prompted the session; he states there was no human input in the mathematical ideas and that he has only a cursory understanding of the proof",
+   "verification": "Lean 4 formalization of the four root theorems reported complete in the contributor's repository; paper unrefereed",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.02098",
+   "postcutoff": "https://postcutoff.com/e/2026-12-14-planar-first-passage-percolation-kpz-fluctuations-armstrong-astra-lean/",
+   "id": "2026-12-14-planar-first-passage-percolation-kpz-fluctuations-armstrong-astra-lean"
+  },
+  {
+   "date": "2026-12-14",
+   "problem": "Finite-time singularity for the inviscid surface quasi-geostrophic equation from smooth initial data",
+   "result": "Claimed: a smooth, mean-zero, even, 2π-periodic initial datum whose SQG solution blows up in finite time",
+   "open_since": "",
+   "ai_system": "GPT-6.3 Astra; Gemini Carbon; ChatGPT",
+   "human_role": "Silvestre posed the question and ran the models; he states he did not come up with any significant idea",
+   "verification": "Lean 4 formalization reported complete (0 sorry, standard axioms only); paper unrefereed",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.02082",
+   "postcutoff": "https://postcutoff.com/e/2026-12-14-sqg-finite-time-singularity-silvestre-astra-gemini-carbon-lean/",
+   "id": "2026-12-14-sqg-finite-time-singularity-silvestre-astra-gemini-carbon-lean"
+  },
+  {
+   "date": "2026-12-14",
+   "problem": "abc conjecture (1985), Vojta's conjecture, extended Riemann hypothesis for Dedekind zeta functions, effective Mordell/Faltings, Szpiro, Bombieri–Lang, Zilber–Pink and others (41 statements)",
+   "result": "Lean proofs of all 41 published formal statements pass an independent sandboxed check (statement comparison, standard axioms, kernel); human-readable proofs not published",
+   "open_since": "1985",
+   "ai_system": "Claude (internal Anthropic model)",
+   "human_role": "Levent Alpöge and an anonymous colleague worked with an internal Claude model; the Lean proofs were produced in that collaboration; Sutherland's checks were run with Claude Code",
+   "verification": "Formal proof in Lean, independently rebuilt and kernel-checked by Andrew Sutherland (MIT), 14 Dec 2026; match of formal statements to intended mathematics not settled; no paper or peer review",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "high",
+   "primary_source": "https://alpo.ge/statements_only.tar.gz",
+   "postcutoff": "https://postcutoff.com/e/2026-12-14-sutherland-verifies-alpoge-claude-lean-proofs-41-statements/",
+   "id": "2026-12-14-sutherland-verifies-alpoge-claude-lean-proofs-41-statements"
+  },
   {
    "date": "2026-12-14",
    "problem": "Vaught's conjecture (1961): a complete first-order theory in a countable language has either countably many or perfectly many (2^ℵ0) countable models up to isomorphism",
@@ -20,6 +110,21 @@
    "id": "2026-12-14-vaught-conjecture-false-first-order-conant-freitag-harrison-trainor-terry-chatgpt"
   },
   {
+   "date": "2026-12-14",
+   "problem": "1/3–2/3 conjecture on balanced pairs in finite posets (Kislitsyn 1968; Fredman 1976; Linial 1984)",
+   "result": "Claimed computer-assisted proof for all finite non-chain posets (inclusive interval [1/3, 2/3])",
+   "open_since": "1968",
+   "ai_system": "GPT-6.3 Astra",
+   "human_role": "Swee Hong Chan suggested the strategy (finite roadmap); GPT-6.3 Astra generated the proof; Heilman posted it, takes no credit, understanding 'none'",
+   "verification": "Unrefereed; finite inequalities machine-checked, reductions explicitly awaiting human review; no Lean formalization",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "low",
+   "primary_source": "https://hexagonmath.org/abs/2612.02085",
+   "postcutoff": "https://postcutoff.com/e/2026-12-14-one-third-two-thirds-conjecture-heilman-chan-gpt-6-3-astra/",
+   "id": "2026-12-14-one-third-two-thirds-conjecture-heilman-chan-gpt-6-3-astra"
+  },
+  {
    "date": "2026-12-13",
    "problem": "Bang's affine plank conjecture (1951): planks covering a convex body have relative widths summing to at least 1",
    "result": "Proof for every compact convex body in every dimension, by an integration argument with log-concave densities over 3^n sign words",
@@ -33,6 +138,36 @@
    "primary_source": "https://hexagonmath.org/abs/2612.01526",
    "postcutoff": "https://postcutoff.com/e/2026-12-13-bang-plank-conjecture-proof-krachun-balitskiy-gpt-6-3-astra/",
    "id": "2026-12-13-bang-plank-conjecture-proof-krachun-balitskiy-gpt-6-3-astra"
+  },
+  {
+   "date": "2026-12-13",
+   "problem": "Random k-SAT satisfiability threshold conjecture (exact value for every k ≥ 3, including 3-SAT)",
+   "result": "Claimed: for every k ≥ 3 the threshold equals the survey-propagation (1RSB) prediction; 3-SAT threshold 4.266784294024443810…, computable to b digits in O(b^5 + k log² k) time",
+   "open_since": "2002",
+   "ai_system": "GPT-6.2 Astra; GPT-6.3 Astra; Claude; Codex",
+   "human_role": "Achlioptas and Vorobyev directed the work and state they checked the paper; Astra wrote the first version of the arguments and verification code, Claude rewrote the proofs and contributed Sections 16–20, Astra produced the Lean formalization",
+   "verification": "Unrefereed arXiv preprint; Lean 4 formalization for k ≥ 5 on Zenodo; computer-assisted interval verification rerun independently by Claude",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.21251",
+   "postcutoff": "https://postcutoff.com/e/2026-12-13-random-k-sat-threshold-exact-every-k-achlioptas-vorobyev-astra/",
+   "id": "2026-12-13-random-k-sat-threshold-exact-every-k-achlioptas-vorobyev-astra"
+  },
+  {
+   "date": "2026-12-13",
+   "problem": "Gilbert–Pollak conjecture: the Steiner ratio of the Euclidean plane is √3/2",
+   "result": "Claimed: S(P) ≥ (√3/2)·M(P) for every finite planar set P with at least two points, sharp for the equilateral triangle; both inequalities and sharpness formalized in Lean 4",
+   "open_since": "1968",
+   "ai_system": "Codex; ChatGPT",
+   "human_role": "Bardamov posed the problem and states Codex found and formalized the proof after ChatGPT exploration; Zeng's parallel Hexagon proof is unchecked by any human",
+   "verification": "Unrefereed arXiv preprint with a Lean 4 formalization cited by revision (not publicly linked); parallel Hexagon claim unchecked",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.20640",
+   "postcutoff": "https://postcutoff.com/e/2026-12-13-gilbert-pollak-steiner-ratio-conjecture-bardamov-codex-lean/",
+   "id": "2026-12-13-gilbert-pollak-steiner-ratio-conjecture-bardamov-codex-lean"
   },
   {
    "date": "2026-12-13",
@@ -588,6 +723,21 @@
    "primary_source": "https://arxiv.org/abs/2612.08455",
    "postcutoff": "https://postcutoff.com/e/2026-12-05-manickam-miklos-singhi-conjecture-proved-iarovikova-kupavskii-tian-chatgpt/",
    "id": "2026-12-05-manickam-miklos-singhi-conjecture-proved-iarovikova-kupavskii-tian-chatgpt"
+  },
+  {
+   "date": "2026-12-05",
+   "problem": "How do specialists judge the AI-generated proofs released by OpenAI (Sept–Oct 2026) and Anthropic's Levent Alpöge?",
+   "result": "Ten specialists' informal readings, collected by Sylvia Serfaty: operator algebraists consider OpenAI's free group factor, quasitrace and single-generation results correct; other readers call specific proofs original, beautiful or opaque, and several have only begun reading.",
+   "open_since": "",
+   "ai_system": "OpenAI internal model; Claude Fable; ChatGPT; Claude",
+   "human_role": "Human-led assessment; several commentators used ChatGPT or Claude to help them read the proofs",
+   "verification": "Expert reading (informal), not peer review",
+   "status": "confirmed",
+   "lean": "no",
+   "confidence": "high",
+   "primary_source": "https://serfatysylvia.github.io/AI-proofs-commentary/",
+   "postcutoff": "https://postcutoff.com/e/2026-12-05-serfaty-ai-generated-proofs-commentary-ten-experts/",
+   "id": "2026-12-05-serfaty-ai-generated-proofs-commentary-ten-experts"
   },
   {
    "date": "2026-12-04",
@@ -3431,8 +3581,8 @@
    "open_since": "1951",
    "ai_system": "Unreleased OpenAI model; GPT-6 Astra",
    "human_role": "OpenAI model produced the original quasitrace counterexample; Arulseelan and Hanson re-derived it, devised the monotone completeness argument, and reworked GPT 6 Astra's preliminary write-up",
-   "verification": "Quasitrace disproof reproduced by named independent experts in an unrefereed preprint; monotone completeness result unrefereed",
-   "status": "pending",
+   "verification": "Quasitrace disproof reproduced by named independent experts in an unrefereed preprint and expounded by Blackadar and Rørdam (arXiv 2612.08292); Shlyakhtenko (Serfaty's collection, Dec 2026): 'We are by now sure that the results are correct'; monotone completeness result unrefereed",
+   "status": "confirmed",
    "lean": "no",
    "confidence": "medium",
    "primary_source": "https://arxiv.org/abs/2610.27184",
@@ -4181,7 +4331,7 @@
    "open_since": "",
    "ai_system": "OpenAI internal model (unreleased)",
    "human_role": "Autonomous by OpenAI's fixed procedure (per README)",
-   "verification": "Checked by a named independent specialist: Dima Shlyakhtenko (UCLA) gives a self-contained proof of a stronger C*-algebra statement implying L(F_n) ≅ L(F_2) (arXiv 2610.19590, unrefereed; ChatGPT 6.0 Pro used to analyse OpenAI's proof); OpenAI's Lean formalization has review status 'unchecked'",
+   "verification": "Checked by a named independent specialist: Dima Shlyakhtenko (UCLA) gives a self-contained proof of a stronger C*-algebra statement implying L(F_n) ≅ L(F_2) (arXiv 2610.19590, unrefereed; ChatGPT 6.0 Pro used to analyse OpenAI's proof); OpenAI's Lean formalization has review status 'unchecked'; Shlyakhtenko in Serfaty's collection (Dec 2026): 'We are by now sure that the results are correct'",
    "status": "confirmed",
    "lean": "yes",
    "confidence": "medium",
@@ -6306,6 +6456,21 @@
   }
  ],
  "roundups": [
+  {
+   "date": "2026-12-15",
+   "title": "Hexagon, arXiv and Zenodo, 15 Dec: the random k-SAT threshold, KPZ fluctuations in first-passage percolation, SQG blow-up, the 1/3–2/3 conjecture, H(2) = 4, graphic TSP below 4/3, Gilbert–Pollak, Graham's pebbling and Scholz counterexamples and K7-minor-free graphs 7-colourable, among 402 Hexagon works and 682 arXiv papers with AI disclosures",
+   "postcutoff": "https://postcutoff.com/e/2026-12-15-hexagon-arxiv-results-december-15-listing/"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "arXiv, 13–15 Dec 2026: 340 papers (part 2 of 2: analysis, PDE, probability, computer science, physics) whose authors disclose AI in proofs, computations, code, writing or formalization, grouped by field",
+   "postcutoff": "https://postcutoff.com/e/2026-12-15-arxiv-ai-disclosures-december-13-15-listing-part-2/"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "arXiv, 13–15 Dec 2026: 253 papers (part 1 of 2: combinatorics, algebra, number theory, geometry, topology) whose authors disclose AI in proofs, computations, code, writing or formalization, grouped by field",
+   "postcutoff": "https://postcutoff.com/e/2026-12-15-arxiv-ai-disclosures-december-13-15-listing/"
+  },
   {
    "date": "2026-12-14",
    "title": "Hexagon and arXiv, 14 Dec: a nonnegative formula for Schubert structure constants, the Formanek–Zelmanov–Lubotzky conjecture, the Brown–Douglas–Fillmore question on the Calkin algebra, Chen–Lih–Wu and Meyer's equitable colouring conjectures, every convex ternary sextic is SOS, the C^{p'}-conjecture and the Krzyż conjecture, among 264 Hexagon works and 188 arXiv papers with AI disclosures",
