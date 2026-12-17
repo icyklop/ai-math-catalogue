@@ -1,9 +1,24 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "source": "https://postcutoff.com",
  "license": "CC-BY-4.0",
- "count": 435,
+ "count": 441,
  "results": [
+  {
+   "date": "2026-12-17",
+   "problem": "Erdős problem #1057: is C(x), the number of Carmichael numbers up to x, equal to x^{1−o(1)}?",
+   "result": "C(x) = x^{1−o(1)}, first in Lean (Oct 2026), now with a second human-readable proof; Pomerance's precise conjecture reduced to a smooth-shifted-primes bound",
+   "open_since": "",
+   "ai_system": "Claude; OpenAI Codex",
+   "human_role": "Lean proof: four solvers with OpenAI Codex, building on OpenAI's formalized zero-free region; second proof: Granville, with most details worked out in prompted discussions with Claude",
+   "verification": "Lean 4 proof (Prize review pending) + unrefereed arXiv preprint",
+   "status": "confirmed",
+   "lean": "yes",
+   "confidence": "high",
+   "primary_source": "https://arxiv.org/abs/2612.25606",
+   "postcutoff": "https://postcutoff.com/e/2026-12-17-granville-carmichael-numbers-erdos-1057-claude/",
+   "id": "2026-12-17-granville-carmichael-numbers-erdos-1057-claude"
+  },
   {
    "date": "2026-12-16",
    "problem": "Cohen–Lenstra heuristics: average 5-torsion of class groups of real quadratic fields; second moment of 3-torsion",
@@ -18,6 +33,81 @@
    "primary_source": "https://hexagonmath.org/abs/2612.02746",
    "postcutoff": "https://postcutoff.com/e/2026-12-16-bhargava-cohen-lenstra-real-quadratic-5-torsion-3-torsion-second-moment-claude-gpt/",
    "id": "2026-12-16-bhargava-cohen-lenstra-real-quadratic-5-torsion-3-torsion-second-moment-claude-gpt"
+  },
+  {
+   "date": "2026-12-16",
+   "problem": "Existence of Birkhoff sections for all Reeb flows on closed three-manifolds (previously known for C^∞-generic or nondegenerate flows)",
+   "result": "Every Reeb flow on a closed three-manifold has a Birkhoff section",
+   "open_since": "",
+   "ai_system": "GPT-6.2 Astra",
+   "human_role": "The authors prompted Astra to combine arguments from three prior papers; Astra supplied the decisive Weyl-law trick and was crucial for the three-body application; the authors rewrote everything",
+   "verification": "Unrefereed arXiv preprint",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "high",
+   "primary_source": "https://arxiv.org/abs/2612.27157",
+   "postcutoff": "https://postcutoff.com/e/2026-12-17-birkhoff-sections-reeb-flows-cristofaro-gardiner-edtmair-astra/",
+   "id": "2026-12-17-birkhoff-sections-reeb-flows-cristofaro-gardiner-edtmair-astra"
+  },
+  {
+   "date": "2026-12-16",
+   "problem": "Brocard's problem (1876), Ramanujan (1913), Erdős problem #398: solutions of n! + 1 = m²",
+   "result": "Claimed: only n = 4, 5, 7, in Lean (Tariolle; Berish) and on Hexagon (Goel)",
+   "open_since": "1876",
+   "ai_system": "GPT-6.3 Astra; OpenAI Codex; Claude; Gemini",
+   "human_role": "Tariolle chose the problem, pointed the agents to the abc formalization and then to OpenAI's Beal preprint; GPT-6.3 Astra agents found the application and wrote the Lean proof. Berish directed Codex. Goel steered several models.",
+   "verification": "Lean 4 formalizations (Tariolle; Berish), resting on OpenAI's formalized spectral height theorem; not peer-reviewed",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.26449",
+   "postcutoff": "https://postcutoff.com/e/2026-12-17-brocard-ramanujan-erdos-398-lean-proofs-openai-spectral-height/",
+   "id": "2026-12-17-brocard-ramanujan-erdos-398-lean-proofs-openai-spectral-height"
+  },
+  {
+   "date": "2026-12-16",
+   "problem": "Closed geodesic problem: infinitely many closed geodesics on every closed Riemannian manifold (simply connected case)",
+   "result": "Claimed for all simply connected closed manifolds of dimension ≥ 2",
+   "open_since": "",
+   "ai_system": "GPT-6 Astra; GPT-6.2 Astra",
+   "human_role": "The author spotted the key observation (Remark 1.1) and the approach via p-fold iteration over all primes; the proof emerged from discussions with ChatGPT; the author reorganized it",
+   "verification": "Unrefereed arXiv preprint",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.26942",
+   "postcutoff": "https://postcutoff.com/e/2026-12-17-closed-geodesic-problem-simply-connected-yi-wang-chatgpt-astra/",
+   "id": "2026-12-17-closed-geodesic-problem-simply-connected-yi-wang-chatgpt-astra"
+  },
+  {
+   "date": "2026-12-16",
+   "problem": "Combinatorial interpretation of Kronecker coefficients (Murnaghan 1938; Stanley's Problem 10; Pak, Panova open problems)",
+   "result": "Claimed: Kronecker coefficients count circled ballot colored tableaux",
+   "open_since": "1938",
+   "ai_system": "ChatGPT 6.3; Claude",
+   "human_role": "Long discussions with ChatGPT and Claude; after the authors pointed to Lam's approach, ChatGPT 6.3 proposed the main framework; the authors take responsibility",
+   "verification": "Unrefereed arXiv note (about three pages of mathematics)",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.26919",
+   "postcutoff": "https://postcutoff.com/e/2026-12-17-kronecker-coefficients-colored-tableaux-guo-kang-xiong-chatgpt/",
+   "id": "2026-12-17-kronecker-coefficients-colored-tableaux-guo-kang-xiong-chatgpt"
+  },
+  {
+   "date": "2026-12-16",
+   "problem": "Constant in the linear Hadwiger theorem (Hadwiger's conjecture, 1943, asks for t colours when there is no K_{t+1} minor)",
+   "result": "χ(G) ≤ 3t − 2 for every graph G with no K_{t+1} minor",
+   "open_since": "1943",
+   "ai_system": "GPT-6.3 Astra",
+   "human_role": "Norin was testing approaches to improve the constant; GPT-6.3 Astra found the proof; Norin rewrote and verified it",
+   "verification": "Unrefereed arXiv preprint, two pages; no formalization announced",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "high",
+   "primary_source": "https://arxiv.org/abs/2612.26943",
+   "postcutoff": "https://postcutoff.com/e/2026-12-17-norin-hadwiger-3t-minus-2-colours-gpt-6-3-astra/",
+   "id": "2026-12-17-norin-hadwiger-3t-minus-2-colours-gpt-6-3-astra"
   },
   {
    "date": "2026-12-15",
@@ -6531,6 +6621,21 @@
   }
  ],
  "roundups": [
+  {
+   "date": "2026-12-17",
+   "title": "Hexagon and arXiv, 17 Dec: Hadwiger 3t−2, Granville 'with Claude' on Carmichael numbers, a Kronecker rule, closed geodesics, Birkhoff sections, Brocard–Ramanujan in Lean and an acyclic-orientations FPRAS, among 489 Hexagon works and 514 arXiv papers",
+   "postcutoff": "https://postcutoff.com/e/2026-12-17-hexagon-arxiv-results-december-17-listing/"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "arXiv, 17 Dec 2026: 201 papers whose authors disclose AI in proofs, computations, code, writing or formalization, grouped by field",
+   "postcutoff": "https://postcutoff.com/e/2026-12-17-arxiv-ai-disclosures-december-17-listing/"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Hexagon, 16–17 Dec 2026 (part 2): 401 further AI-generated and AI-assisted works grouped by contributor, with Hexagon's authorship and human-understanding labels",
+   "postcutoff": "https://postcutoff.com/e/2026-12-17-hexagon-arxiv-results-december-17-listing-part-2/"
+  },
   {
    "date": "2026-12-16",
    "title": "Hexagon and arXiv, 16 Dec: a subpolynomial log-rank bound, optimal list labeling, the Erdős Matching Conjecture for large n, r(4,t) up to a constant, Yau's four minimal spheres, sorting X+Y, Bhargava's Cohen–Lenstra cases and halving lines, among 503 Hexagon works and 510 arXiv papers",
