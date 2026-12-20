@@ -1,9 +1,24 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "source": "https://postcutoff.com",
  "license": "CC-BY-4.0",
- "count": 455,
+ "count": 461,
  "results": [
+  {
+   "date": "2026-12-20",
+   "problem": "Termination of flips (known in dimension three; dimension four claimed in 2026)",
+   "result": "Claimed termination of log flips for log canonical pairs of dimension ≤ 5 with real boundary, relative to a quasi-projective base",
+   "open_since": "",
+   "ai_system": "GPT-6.3 Astra; ChatGPT; Codex; Pharos (multi-agent GPT-6.3 Astra)",
+   "human_role": "Bi initiated and directed the investigation and supplied reductions and questions; models developed substantial parts and drafted; review by language models",
+   "verification": "Language-model review only; unrefereed; no formal proof",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.04600",
+   "postcutoff": "https://postcutoff.com/e/2026-12-20-termination-log-flips-dimension-five-shutao-bi-chatgpt-astra/",
+   "id": "2026-12-20-termination-log-flips-dimension-five-shutao-bi-chatgpt-astra"
+  },
   {
    "date": "2026-12-19",
    "problem": "Farb–Mosher question (2002): do mapping class groups contain convex cocompact closed surface subgroups? Equivalently, are there closed surface-by-surface bundles with Gromov-hyperbolic fundamental group?",
@@ -18,6 +33,21 @@
    "primary_source": "https://hexagonmath.org/abs/2612.04070",
    "postcutoff": "https://postcutoff.com/e/2026-12-19-convex-cocompact-surface-subgroups-mapping-class-group-webb-wright-chatgpt/",
    "id": "2026-12-19-convex-cocompact-surface-subgroups-mapping-class-group-webb-wright-chatgpt"
+  },
+  {
+   "date": "2026-12-19",
+   "problem": "Birch and Swinnerton-Dyer conjecture (Clay Millennium Prize problem), rank part; finiteness of Tate–Shafarevich groups; Tate conjecture for divisors in characteristic p",
+   "result": "Claimed: for every elliptic curve E over ℚ, rank E(ℚ) = ord_{s=1} L(E,s); Sha finite for every abelian variety over a number field; RH for L(Sym^m E, s) for all m ≥ 1; Tate conjecture for divisors over finitely generated fields of characteristic p, hence full BSD over global function fields. Leading-coefficient formula over ℚ open except in Selmer corank 0 and 1.",
+   "open_since": "1965",
+   "ai_system": "Unnamed internal OpenAI model",
+   "human_role": "Manuscripts and Lean attributed to an unnamed internal model; OpenAI researchers released them; independent Lean re-check by Andrew Sutherland (MIT) with Claude Code",
+   "verification": "Lean-verified (rank equality with meromorphic continuation, Sha finiteness, function-field BSD, Tate for surfaces; independently re-checked, 40/40); papers not peer-reviewed; symmetric-power RH and higher-dimensional Tate not formalized",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://github.com/openai/math/blob/main/history.md#december-19-2026",
+   "postcutoff": "https://postcutoff.com/e/2026-12-19-openai-birch-swinnerton-dyer-rank-conjecture-lean/",
+   "id": "2026-12-19-openai-birch-swinnerton-dyer-rank-conjecture-lean"
   },
   {
    "date": "2026-12-19",
@@ -51,6 +81,21 @@
   },
   {
    "date": "2026-12-19",
+   "problem": "Regularity conjecture for Diophantine quadruples (every quadruple {a, b, c, d} satisfies the Arkin–Hoggatt–Straus regularity identity)",
+   "result": "Claimed proof, reduced to two finite computations carried out with certificates",
+   "open_since": "",
+   "ai_system": "GPT-6.3 Astra; ChatGPT; Aleph (Claude; ChatGPT; Gemini and bespoke models)",
+   "human_role": "Leading specialists supplied the key ideas and approach and checked the main results; AI tools explored ideas and developed and wrote up arguments",
+   "verification": "Computer verification of finite cases with certificates; unrefereed",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.04473",
+   "postcutoff": "https://postcutoff.com/e/2026-12-19-diophantine-quadruples-regularity-conjecture-dujella-kazalicki-slijepcevic-aleph-astra/",
+   "id": "2026-12-19-diophantine-quadruples-regularity-conjecture-dujella-kazalicki-slijepcevic-aleph-astra"
+  },
+  {
+   "date": "2026-12-19",
    "problem": "Highway conjecture for Langton's ant: from every finite initial configuration the ant eventually builds the 104-step periodic highway",
    "result": "Counterexample: from an explicit 741-black-square board the ant traces an expanding square spiral whose turn sequence is never eventually periodic; argument and finite computations formalized in Lean 4",
    "open_since": "",
@@ -63,6 +108,51 @@
    "primary_source": "https://hexagonmath.org/abs/2612.04270",
    "postcutoff": "https://postcutoff.com/e/2026-12-19-langton-ant-highway-conjecture-disproved-gundersen-codex-claude-lean/",
    "id": "2026-12-19-langton-ant-highway-conjecture-disproved-gundersen-codex-claude-lean"
+  },
+  {
+   "date": "2026-12-19",
+   "problem": "Question of Barnet-Lamb, Gee, Geraghty and Taylor: is every potentially crystalline representation potentially diagonalizable?",
+   "result": "Claimed yes, in full generality, with a classification of components after base change",
+   "open_since": "",
+   "ai_system": "ChatGPT",
+   "human_role": "Two specialists directed the work; ChatGPT explored strategies, checked arguments and drafted much of the text",
+   "verification": "Unrefereed; some parts human-checked",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.04350",
+   "postcutoff": "https://postcutoff.com/e/2026-12-19-potentially-crystalline-potentially-diagonalizable-dieulefait-freitas-chatgpt/",
+   "id": "2026-12-19-potentially-crystalline-potentially-diagonalizable-dieulefait-freitas-chatgpt"
+  },
+  {
+   "date": "2026-12-19",
+   "problem": "Schützenberger's factorization conjecture: every finite maximal code C over A has finite P, T with 1 − C = P(1 − A)T",
+   "result": "Claimed counterexample: a 111-word finite maximal binary code with only a signed factorization",
+   "open_since": "",
+   "ai_system": "AI agents (Codex and others; unspecified)",
+   "human_role": "Contributor organised the project; agents produced construction and proof; no human check claimed",
+   "verification": "Lean formalization and executable checks mentioned by the contributor; code size, maximality and unique decodability re-checked by postcutoff.com; core non-factorization step unchecked by humans",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.04440",
+   "postcutoff": "https://postcutoff.com/e/2026-12-19-schutzenberger-factorization-conjecture-counterexample-111-word-code-siyuan-li-agents/",
+   "id": "2026-12-19-schutzenberger-factorization-conjecture-counterexample-111-word-code-siyuan-li-agents"
+  },
+  {
+   "date": "2026-12-19",
+   "problem": "Van der Waerden's conjecture (1936) on the density of monic integer polynomials with Galois group smaller than Sₙ",
+   "result": "Claimed: the conjecture holds in all degrees, the last case n = 5 being new, with power-saving error terms (one proof conditional on Bombieri–Lang)",
+   "open_since": "1936",
+   "ai_system": "GPT-6.3 Astra; GPT-6.2 Astra; Claude Opus 5.5",
+   "human_role": "A number theorist guided the models and wrote the abstract; ChatGPT obtained the new results and wrote the paper; Claude Opus 5.5 reviewed it",
+   "verification": "Unrefereed; not human-reviewed except the introduction",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.04494",
+   "postcutoff": "https://postcutoff.com/e/2026-12-19-van-der-waerden-conjecture-galois-groups-entin-chatgpt-6-3-astra/",
+   "id": "2026-12-19-van-der-waerden-conjecture-galois-groups-entin-chatgpt-6-3-astra"
   },
   {
    "date": "2026-12-18",
@@ -6831,6 +6921,16 @@
   }
  ],
  "roundups": [
+  {
+   "date": "2026-12-20",
+   "title": "Hexagon, 19–20 Dec: a superpolynomial secret-sharing lower bound (Lean), van der Waerden's 1936 conjecture claimed in full, potentially crystalline ⇒ potentially diagonalizable, log flips terminate in dimension five, Dujella's regularity conjecture, a Schützenberger counterexample candidate, among 566 works",
+   "postcutoff": "https://postcutoff.com/e/2026-12-20-hexagon-results-december-20-listing/"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Hexagon and Zenodo, 19–20 Dec, part 2: the remaining Hexagon works by contributor and the day's Zenodo records with AI statements",
+   "postcutoff": "https://postcutoff.com/e/2026-12-20-hexagon-results-december-20-listing-part-2/"
+  },
   {
    "date": "2026-12-19",
    "title": "Hexagon, 18–19 Dec: convex cocompact surface subgroups (Webb–Wright), Langton's ant highway conjecture disproved, Negami's conjecture twice, Babai's conjecture for A_n nearly, Euler velocity blow-up, Paley cliques, Macdonald's 1988 question, among 433 works",
