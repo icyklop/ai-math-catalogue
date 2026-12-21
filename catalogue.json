@@ -1,9 +1,24 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "source": "https://postcutoff.com",
  "license": "CC-BY-4.0",
- "count": 461,
+ "count": 467,
  "results": [
+  {
+   "date": "2026-12-21",
+   "problem": "Colmez conjecture (1993) on Faltings heights / periods of CM abelian varieties",
+   "result": "Claimed proof for all CM fields, via a lower bound on one cotangent component reduced from the averaged theorem",
+   "open_since": "1993",
+   "ai_system": "GPT Astra; Codex",
+   "human_role": "Essentially autonomous: Sharifi set up the exploratory run and later directed Codex to write and formalize; he says he gave no serious mathematical input",
+   "verification": "Lean formalization of the main results relative to published results (author's statement); not refereed; partly human-checked",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://hexagonmath.org/abs/2612.05352",
+   "postcutoff": "https://postcutoff.com/e/2026-12-21-colmez-conjecture-cm-fields-sharifi-gpt-astra-hexagon/",
+   "id": "2026-12-21-colmez-conjecture-cm-fields-sharifi-gpt-astra-hexagon"
+  },
   {
    "date": "2026-12-20",
    "problem": "Termination of flips (known in dimension three; dimension four claimed in 2026)",
@@ -243,6 +258,66 @@
    "primary_source": "https://hexagonmath.org/abs/2612.04075",
    "postcutoff": "https://postcutoff.com/e/2026-12-18-strong-immersion-well-quasi-ordering-nash-williams-gpt-6-2-sol-claim/",
    "id": "2026-12-18-strong-immersion-well-quasi-ordering-nash-williams-gpt-6-2-sol-claim"
+  },
+  {
+   "date": "2026-12-18",
+   "problem": "Ivrii's conjecture (1980): periodic billiard trajectories in a smooth bounded domain have measure zero; it implies the two-term Weyl law",
+   "result": "Claimed proof in dimension two (Hu–Huang–Zou), giving the two-term Weyl asymptotics for Dirichlet and Neumann eigenvalues of every smooth bounded planar domain; a separate claim for all dimensions (Peng–Wu, Hexagon)",
+   "open_since": "1980",
+   "ai_system": "ChatGPT; Antigravity",
+   "human_role": "AI-assisted: the Tsinghua authors developed the proof, using ChatGPT for strategy discussion, calculations, checking and drafting; Peng and Wu used Antigravity for exploration, scripts and drafting",
+   "verification": "Unrefereed preprints; draft on GitHub; no formal verification",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.30032",
+   "postcutoff": "https://postcutoff.com/e/2026-12-21-ivrii-conjecture-planar-billiards-two-term-weyl-hu-huang-zou-chatgpt/",
+   "id": "2026-12-21-ivrii-conjecture-planar-billiards-two-term-weyl-hu-huang-zou-chatgpt"
+  },
+  {
+   "date": "2026-12-18",
+   "problem": "Combinatorial formula for the Schur coefficients of modified Macdonald polynomials, the (q,t)-Kostka polynomials (Macdonald 1988; positivity proved by Haiman 2001 geometrically)",
+   "result": "A positive formula as a sum over standard Young tableaux, with q- and t-statistics from cocharge and descent sets; as a corollary a new proof of Macdonald positivity",
+   "open_since": "1988",
+   "ai_system": "GPT-5.6 Sol; GPT-6 Astra; GPT-6.2 Astra; GPT-6.3 Astra",
+   "human_role": "AI-assisted collaboration since July 2026; authors and AI both contributed key ideas; authors rewrote all arguments",
+   "verification": "Unrefereed preprint; authors state they read and understood all arguments",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.31157",
+   "postcutoff": "https://postcutoff.com/e/2026-12-21-macdonald-kostka-combinatorial-formula-gu-guo-qiu-zhang-chatgpt/",
+   "id": "2026-12-21-macdonald-kostka-combinatorial-formula-gu-guo-qiu-zhang-chatgpt"
+  },
+  {
+   "date": "2026-12-18",
+   "problem": "Rank rigidity for CAT(0) spaces with a geometric group action (Ballmann–Buyalo conjecture, 2008; rank rigidity question for Hadamard spaces open since Ballmann's 1985 theorem for manifolds)",
+   "result": "Claimed in every rank, together with automatic duality for geometric actions",
+   "open_since": "2008",
+   "ai_system": "GPT-6.3 Astra",
+   "human_role": "AI-assisted: Cavallucci found the general proof with GPT-6.3; all three authors then reworked and rewrote it; Stadler's prior work covered ranks 2–4",
+   "verification": "Unrefereed preprint; authors state they worked through all arguments",
+   "status": "pending",
+   "lean": "no",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.31289",
+   "postcutoff": "https://postcutoff.com/e/2026-12-21-rank-rigidity-hadamard-spaces-cavallucci-lytchak-stadler-gpt-6-3/",
+   "id": "2026-12-21-rank-rigidity-hadamard-spaces-cavallucci-lytchak-stadler-gpt-6-3"
+  },
+  {
+   "date": "2026-12-18",
+   "problem": "Beating the Cohn–Elkies linear programming bound for sphere packing density in high dimensions",
+   "result": "Claimed exponential improvement for all packings: limsup Δ_n^(1/n) ≤ √(e/2π) − ε with ε ≈ 1.4 × 10⁻¹¹",
+   "open_since": "2003",
+   "ai_system": "Large language models (unnamed)",
+   "human_role": "AI-assisted: the author says the proof was 'developed with large language models'; parts are formalized in Lean",
+   "verification": "Unrefereed preprint; partial Lean formalization; the parallel Hexagon claim has no human check",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://arxiv.org/abs/2612.31342",
+   "postcutoff": "https://postcutoff.com/e/2026-12-21-sphere-packing-beyond-cohn-elkies-zubrilina-llm/",
+   "id": "2026-12-21-sphere-packing-beyond-cohn-elkies-zubrilina-llm"
   },
   {
    "date": "2026-12-17",
@@ -1488,6 +1563,21 @@
    "primary_source": "https://arxiv.org/abs/2611.38354",
    "postcutoff": "https://postcutoff.com/e/2026-12-01-bogolyubov-ruzsa-log-cubed-yumou-fei-chatgpt-pro/",
    "id": "2026-12-01-bogolyubov-ruzsa-log-cubed-yumou-fei-chatgpt-pro"
+  },
+  {
+   "date": "2026-12-01",
+   "problem": "Erdős problem #530 (ii) (Riddell 1969): is ℓ(N) ~ N^{1/2}? Alon–Erdős 1985 Sidon covering conjecture",
+   "result": "Negative answer to both: ℓ(N) < (1 − 2^−1050004)√N for all N ≥ 2^29400300, with a Lean 4 proof.",
+   "open_since": "1969",
+   "ai_system": "Gemini",
+   "human_role": "AI-assisted: Shubham Milind Phal lists Gemini as co-author of the proof and paper and submitted it through Google Antigravity; how the work was split is not stated. The earlier Conjectures.io solver's tools are not known to us.",
+   "verification": "Formal proof in Lean 4 against a faithful statement of the problem (merged on Left to Solve; recompiled by an independent reviewer); no human-refereed paper",
+   "status": "confirmed",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://github.com/shubhamphal/erdos-530",
+   "postcutoff": "https://postcutoff.com/e/2026-12-01-erdos-530-sidon-subsets-disproved-lean-gemini/",
+   "id": "2026-12-01-erdos-530-sidon-subsets-disproved-lean-gemini"
   },
   {
    "date": "2026-12-01",
@@ -6921,6 +7011,21 @@
   }
  ],
  "roundups": [
+  {
+   "date": "2026-12-21",
+   "title": "arXiv AI disclosures, 17–21 Dec: Ivrii's conjecture in the plane, a tableau formula for q,t-Kostka polynomials, rank rigidity for CAT(0) spaces, sphere packing beyond Cohn–Elkies, Yates's problem, the strong Atiyah conjecture for hyperbolic subgroups, SL_n(ℤ) commutators, among 235 papers",
+   "postcutoff": "https://postcutoff.com/e/2026-12-21-arxiv-ai-disclosures-december-21-listing/"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Hexagon, 20–21 Dec: the Colmez conjecture from an unsupervised GPT Astra run, Anthropic's unchecked quantum attack on SQIsign's hardness assumption, sutured instanton ≅ sutured Floer, Bombieri–Vinogradov past 1/2 for fixed residues, odd-cycle Ramsey exponents, among 600 works",
+   "postcutoff": "https://postcutoff.com/e/2026-12-21-hexagon-results-december-21-listing/"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Hexagon, 20–21 Dec, part 2: the remaining 458 works by contributor",
+   "postcutoff": "https://postcutoff.com/e/2026-12-21-hexagon-results-december-21-listing-part-2/"
+  },
   {
    "date": "2026-12-20",
    "title": "Hexagon, 19–20 Dec: a superpolynomial secret-sharing lower bound (Lean), van der Waerden's 1936 conjecture claimed in full, potentially crystalline ⇒ potentially diagonalizable, log flips terminate in dimension five, Dujella's regularity conjecture, a Schützenberger counterexample candidate, among 566 works",
