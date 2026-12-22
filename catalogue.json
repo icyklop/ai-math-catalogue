@@ -1,9 +1,24 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "source": "https://postcutoff.com",
  "license": "CC-BY-4.0",
- "count": 467,
+ "count": 468,
  "results": [
+  {
+   "date": "2026-12-22",
+   "problem": "Listed problems from the Erdős, Kourovka and Written on the Wall collections and catalogued conjectures",
+   "result": "Three listed questions newly marked settled; Lean proofs added for about ten earlier results",
+   "open_since": "",
+   "ai_system": "GPT-6.3 Astra; GPT-6.2 Sol; OpenAI Codex; Claude Opus 5.6; Claude Code",
+   "human_role": "Varies; stated per item where the commit says so",
+   "verification": "Lean proofs registered or in the repositories, as reported there; not re-run by us",
+   "status": "pending",
+   "lean": "yes",
+   "confidence": "medium",
+   "primary_source": "https://github.com/google-deepmind/formal-conjectures/commit/3b9d6e27e2464aa9a67ddd6baa81cbe5d50e6f04",
+   "postcutoff": "https://postcutoff.com/e/2026-12-22-result-repos-december-22-listing/",
+   "id": "2026-12-22-result-repos-december-22-listing"
+  },
   {
    "date": "2026-12-21",
    "problem": "Colmez conjecture (1993) on Faltings heights / periods of CM abelian varieties",
