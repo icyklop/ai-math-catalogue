@@ -697,11 +697,11 @@
   {
    "date": "2026-12-17",
    "problem": "Additive Basis Conjecture of Jaeger, Linial, Payan and Tarsi (1992)",
-   "result": "For every prime p, the union of 2(p−1) bases of F_p^n is an additive basis (three independent AI-assisted proofs)",
+   "result": "For every prime p, the union of 2(p−1) bases of F_p^n is an additive basis (three AI-assisted proofs of 17 Dec 2026 and a fourth by Claude in Anthropic's crypto-notes, 22 Dec)",
    "open_since": "1992",
    "ai_system": "GPT-6.3 Astra; ChatGPT; Gemini 4 Neon; Claude Opus 5.5",
    "human_role": "Keevash: joint work with ChatGPT since June 2026, both contributing 'significant ideas'; Zhou: GPT-6.3 Astra-assisted, author has not verified the full proof; Lowen–Zhu: 'heavy AI assistance', authors still working to understand the proof",
-   "verification": "Unrefereed preprints (arXiv, Hexagon); Zhou reports a Lean formalization effort",
+   "verification": "Unrefereed preprints (arXiv, Hexagon); the Lean proof of the fourth version (Anthropic's crypto-notes, note 213) passed an outside rebuild by Sulat (JP Caparas, 24 Dec), statement not reviewed by a specialist; Zhou reports a Lean formalization effort",
    "status": "pending",
    "lean": "yes",
    "confidence": "medium",
